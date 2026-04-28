@@ -84,13 +84,6 @@ export default defineConfig({
       'apps/website/experimental/**',
     ],
     rules: {
-      camelcase: [
-        'error',
-        {
-          properties: 'never',
-          ignoreDestructuring: true,
-        },
-      ],
       'capitalized-comments': [
         'error',
         'always',
