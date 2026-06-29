@@ -2,16 +2,12 @@ packages:
   - 'apps/*'
   - 'packages/*'
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@latest
-  vitest: npm:@voidzero-dev/vite-plus-test@latest
-  vite-plus: latest
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.1318359eba93dfc997012ce2801f02fbe5534902
+  vite-plus: 0.0.0-commit.1318359eba93dfc997012ce2801f02fbe5534902
 overrides:
   vite: 'catalog:'
-  vitest: 'catalog:'
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
